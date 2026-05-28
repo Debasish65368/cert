@@ -3,41 +3,125 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta http-equiv="Cache-Control" content="no-store"/>
 <title>Course Certificate</title>
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
   body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #202124;
+    color: #bdc1c6;
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
   }
-  .btn-cert {
-    display: inline-block;
-    background: #2e6db4;
-    color: #fff;
-    border: none;
-    border-radius: 10px;
-    padding: 16px 48px;
-    font-size: 17px;
+
+  .certificate-view {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+
+  .certificate-card {
+    width: min(100%, 574px);
+    margin-top: 8vh;
+    text-align: center;
+  }
+
+  .pdf-icon {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 30px;
+    border-radius: 8px;
+    background: #1c1d20;
+    display: grid;
+    place-items: center;
+    color: #242529;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1;
+    opacity: 0.62;
+  }
+
+  .pdf-name {
+    color: #b9bcc2;
+    font-size: 32px;
     font-weight: 400;
-    cursor: pointer;
-    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
-    box-shadow: 0 2px 8px rgba(46,109,180,0.25);
-    letter-spacing: 0.01em;
+    line-height: 1.25;
+    margin-bottom: 34px;
+    word-break: break-word;
+  }
+
+  .open-button {
+    width: 100%;
+    min-height: 112px;
+    border-radius: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #8ab4f8;
+    color: #1f2023;
+    border: none;
     text-decoration: none;
+    font-size: 32px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.15s ease;
   }
-  .btn-cert:hover {
-    background: #1d4f8a;
-    box-shadow: 0 4px 16px rgba(46,109,180,0.35);
-    transform: translateY(-1px);
+
+  .open-button:hover {
+    background: #9cc0fb;
   }
-  .btn-cert:active { transform: translateY(0); }
+
+  .open-button:active {
+    transform: scale(0.99);
+  }
+
+  @media (max-width: 700px) {
+    .certificate-card {
+      width: min(100%, 574px);
+      margin-top: 10vh;
+    }
+
+    .pdf-icon {
+      width: 42px;
+      height: 42px;
+      margin-bottom: 24px;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    .pdf-name {
+      font-size: clamp(18px, 4vw, 32px);
+      margin-bottom: 34px;
+    }
+
+    .open-button {
+      min-height: 72px;
+      border-radius: 36px;
+      font-size: 22px;
+    }
+  }
 </style>
 </head>
 <body>
-<a class="btn-cert" href="./certificate.pdf" target="_blank" rel="noopener">Course Certificate</a>
+<main class="certificate-view">
+  <section class="certificate-card" aria-label="Certificate PDF">
+    <div class="pdf-icon" aria-hidden="true">PDF</div>
+    <p class="pdf-name">NOC26CS55S96120005504689898.pdf</p>
+    <a class="open-button" href="https://storage.googleapis.com/2026-mar-hallticketslist/certificate-generation-apr26.pdf" rel="noopener">Open</a>
+  </section>
+</main>
 </body>
 </html>

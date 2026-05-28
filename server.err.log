@@ -1,0 +1,10 @@
+127.0.0.1 - - [28/May/2026 14:58:47] "HEAD /privacy-security-online-social-media.pdf?v=20260508 HTTP/1.1" 200 -
+127.0.0.1 - - [28/May/2026 14:58:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/May/2026 14:59:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/May/2026 14:59:34] code 404, message File not found
+127.0.0.1 - - [28/May/2026 14:59:34] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/May/2026 14:59:38] "GET /privacy-security-online-social-media.pdf?v=20260508 HTTP/1.1" 200 -
+127.0.0.1 - - [28/May/2026 15:04:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/May/2026 15:05:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/May/2026 15:05:16] code 404, message File not found
+127.0.0.1 - - [28/May/2026 15:05:16] "GET /favicon.ico HTTP/1.1" 404 -
